@@ -1,0 +1,7 @@
+[
+  { "question": "How long is the loan period?", "expect": ["21"], "evidence": "loan period is 21 days" },
+  { "question": "What do non-residents pay for membership?", "expect": ["25"], "evidence": "annual fee of 25 dollars" },
+  { "question": "What is the maximum late fee for one book?", "expect": ["6"], "evidence": "reaches 6 dollars" },
+  { "question": "Which day of the week is the library closed?", "expect": ["Monday"], "evidence": "closed on Mondays" },
+  { "question": "Does the library offer a 3D printing service?", "expect": [], "evidence": null }
+]
