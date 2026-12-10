@@ -2,7 +2,7 @@
 
 Paste text, ask a question, get an answer with inline citations.
 
-- **Live URL:** 
+- **Live URL:** https://mini-rag-sooty.vercel.app/
 - **Resume:** https://drive.google.com/file/d/1NozoKeJtwP-MnnmRtfBIRwzY6mIqOWYd/view?usp=drive_link
 
 ## Architecture
