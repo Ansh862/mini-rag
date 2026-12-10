@@ -67,8 +67,21 @@ Gold set: `eval/gold.json` (4 answerable questions and 1 unanswerable) over `eva
 ```bash
 npm run eval -- https://your-app.vercel.app
 ```
+**Results (run locally against the sample document):**
 
-**Results:** _not yet run. Paste the output here with a short note._
+| # | Question | Result |
+|---|---|---|
+| 1 | How long is the loan period? | Pass (21 days) |
+| 2 | What do non-residents pay for membership? | Pass (25 dollars) |
+| 3 | What is the maximum late fee for one book? | Pass (6 dollars) |
+| 4 | Which day of the week is the library closed? | Pass (Monday) |
+| 5 | Does the library offer a 3D printing service? (not in the text) | Pass (correctly says no answer) |
+
+- Success rate: 5/5
+- Recall@4: 4/4 (the correct passage was in the top 4 for every answerable question)
+- Precision of returned chunks: 1.00
+
+**Caveat:** the sample document is tiny and fits in one chunk, so these numbers show the pipeline works end to end but say little about retrieval quality on large documents. A real evaluation would use a longer corpus and more questions.
 
 The sample document is small and fits in one chunk, so recall and precision say little about retrieval quality. Treat the success rate as a smoke test.
 
